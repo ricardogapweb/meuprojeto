@@ -1,0 +1,13 @@
+{
+  "name": "meuprojeto-marketplace",
+  "owner": {
+    "name": "Ricardo Teixeira"
+  },
+  "plugins": [
+    {
+      "name": "meuprojeto",
+      "source": "./",
+      "description": "Receita guiada para criar projetos com o Claude Code, do briefing à publicação."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "meuprojeto",
+  "version": "0.1.0",
+  "description": "Receita guiada para criar projetos com o Claude Code: briefing, estrutura, ambiente, extensões, plano de etapas e entregas com aprovação.",
+  "author": {
+    "name": "Ricardo Teixeira"
+  },
+  "keywords": ["iniciante", "briefing", "plano", "guia", "pt-br"]
+}
