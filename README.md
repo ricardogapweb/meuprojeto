@@ -33,7 +33,7 @@ Pré-requisitos: [Claude Code](https://claude.com/claude-code) e [Git](https://g
 Dentro do Claude Code, digite:
 
 ```text
-/plugin marketplace add <usuario-do-github>/meuprojeto
+/plugin marketplace add ricardogapweb/meuprojeto
 /plugin install meuprojeto@meuprojeto-marketplace
 ```
 
