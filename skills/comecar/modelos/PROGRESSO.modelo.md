@@ -1,10 +1,13 @@
 # Progresso — {{NOME_DO_PROJETO}}
 
 > Fonte única de "onde paramos". A IA atualiza este arquivo ao terminar cada etapa e antes de encerrar cada sessão.
+>
+> meuprojeto: {{VERSAO_DO_MEUPROJETO}}
 
 ## Agora
 - **Etapa atual:** {{ETAPA_ATUAL}}
 - **Situação:** {{SITUACAO}}
+- **Ramo de rascunho:** {{RAMO}}
 - **Próxima ação:** {{PROXIMA_ACAO}}
 - **Notas para retomar:** {{NOTAS}}
 
@@ -13,7 +16,7 @@
 {{PENDENCIAS}}
 
 ## Etapas
-Legenda: `[ ]` a fazer · `[~]` em andamento · `[?]` aguardando aprovação · `[x]` aprovada · `[-]` cancelada
+Legenda: `[ ]` a fazer · `[~]` em andamento · `[?]` aguardando aprovação · `[x]` aprovada · `[-]` cancelada · `[<]` desfeita
 
 {{ETAPAS}}
 <!-- Formato de cada etapa:

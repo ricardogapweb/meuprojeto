@@ -7,6 +7,7 @@
     {
       "name": "meuprojeto",
       "source": "./",
+      "version": "0.2.0",
       "description": "Receita guiada para criar projetos com o Claude Code, do briefing à publicação."
     }
   ]

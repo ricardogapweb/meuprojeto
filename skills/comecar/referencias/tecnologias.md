@@ -11,7 +11,7 @@ Princípio: **a opção mais simples que atende ao projeto**. Menos peças signi
 | Jogo 2D no navegador | **Phaser** (JavaScript) | Jogo para instalar no PC ou 3D: Godot |
 | Automação, robô, script | **Python** | Automação dentro do navegador ou de planilhas: JavaScript |
 
-## Explicações de uma linha (para usar com ele)
+## Explicações de uma linha (para usar com a pessoa)
 - **HTML/CSS/JavaScript:** o esqueleto, a roupa e os movimentos de uma página.
 - **Framework (Astro, Next.js):** um kit pronto que organiza o projeto e evita reinventar a roda.
 - **TypeScript:** JavaScript com "etiquetas" nos dados, que pega erros antes de rodar.

@@ -28,6 +28,8 @@
 - **Estilo:** {{ESTILO}}
 - **Referências:** {{REFERENCIAS}}
 - **Cores e logotipo:** {{CORES}}
+- **Fontes:** {{FONTES}}
+- **Sistema de design:** {{SISTEMA_DE_DESIGN}} <!-- Ex.: design-system/loja-da-ana/MASTER.md, gerado com o ui-ux-pro-max -->
 - **Conteúdo (textos e imagens):** {{CONTEUDO}}
 - **Idioma:** {{IDIOMA}}
 - **Celular:** {{CELULAR}}

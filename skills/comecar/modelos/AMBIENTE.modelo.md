@@ -26,7 +26,13 @@
 {{VARIAVEIS}}
 <!-- Nomes das variáveis do .env e para que servem. Nunca os valores. -->
 
+## Permissões do Claude Code
+Os comandos liberados sem pergunta ficam em `.claude/settings.json`. Para liberar ou bloquear outro, peça à IA.
+
 ## Extensões instaladas
 | Extensão | Tipo | Para que serve | Onde está instalada |
 |---|---|---|---|
+| superpowers | Plugin | Método de planejamento e execução das etapas | Todos os projetos |
+| ui-ux-pro-max | Plugin | Design, telas e acessibilidade | Todos os projetos |
+| security-audit | Skill | Conferência de segurança (`/meuprojeto:seguranca`) | Todos os projetos |
 {{EXTENSOES}}

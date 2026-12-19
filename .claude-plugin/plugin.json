@@ -1,9 +1,11 @@
 {
   "name": "meuprojeto",
-  "version": "0.1.0",
-  "description": "Receita guiada para criar projetos com o Claude Code: briefing, estrutura, ambiente, extensões, plano de etapas e entregas com aprovação.",
+  "version": "0.2.0",
+  "description": "Receita guiada para criar projetos com o Claude Code: briefing, estrutura, ambiente, plano de etapas com superpowers, design com ui-ux-pro-max, segurança com security-audit, entregas com aprovação e publicação.",
   "author": {
     "name": "Ricardo Teixeira"
   },
-  "keywords": ["iniciante", "briefing", "plano", "guia", "pt-br"]
+  "repository": "https://github.com/ricardogapweb/meuprojeto",
+  "license": "MIT",
+  "keywords": ["iniciante", "briefing", "plano", "guia", "pt-br", "superpowers", "seguranca"]
 }
